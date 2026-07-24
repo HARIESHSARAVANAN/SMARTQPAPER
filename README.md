@@ -1,134 +1,240 @@
 <div align="center">
 
-# 🎓 SmartQPaper
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=320&color=0:0f2027,30:203a43,60:2c5364,100:00c6ff&text=📄%20SmartQPaper&fontColor=ffffff&fontSize=58&animation=twinkling&fontAlignY=38"/>
 
-### 🤖 AI-Powered Question Paper Generation & Evaluation System
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=30&duration=3500&pause=1000&color=00E5FF&center=true&vCenter=true&width=1100&lines=AI-Powered+Question+Paper+Generation;Modern+Examination+Management+Platform;Teacher+%7C+Student+%7C+Admin+Portal;FastAPI+%7C+React+%7C+AI+%7C+JWT+Authentication"/>
 
-Generate intelligent question papers, manage examinations, evaluate student responses, and simplify the complete examination workflow.
+<p align="center">
 
-![Python](https://img.shields.io/badge/Python-3.13-blue?style=for-the-badge&logo=python)
-![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi)
-![React](https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-ORM-red?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-success?style=for-the-badge)
+<img src="https://img.shields.io/badge/AI-Powered-blueviolet?style=for-the-badge"/>
 
----
+<img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
 
-**An AI-driven examination platform for educational institutions.**
+<img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+
+<img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Open%20Source-Project-orange?style=for-the-badge"/>
+
+</p>
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=react,typescript,python,fastapi,mysql,git,vscode"/>
+
+</p>
 
 </div>
 
 ---
 
-# 📖 Overview
+# 🚀 SmartQPaper
 
-SmartQPaper is an intelligent examination management system that automates the process of creating, managing, and evaluating question papers.
+### **Next-Generation AI Examination Management System**
 
-The platform enables teachers to generate customized exams using AI, maintain structured question banks, conduct online examinations, and evaluate student performance through an intuitive dashboard.
+SmartQPaper is an intelligent examination platform that automates the complete examination lifecycle, from question bank management to AI-assisted question paper generation, online examinations, automatic evaluation, and performance analytics.
+
+Built using **FastAPI**, **React**, **TypeScript**, and modern web technologies, SmartQPaper aims to reduce manual effort while improving the quality, consistency, and security of examinations.
 
 ---
 
-# ✨ Features
+# ✨ Key Features
 
-## 👨‍🏫 Teacher Module
+## 🤖 Artificial Intelligence
+
+- AI Question Generation
+- Intelligent Paper Generation
+- Automatic Question Selection
+- Difficulty Balancing
+- Smart Question Recommendations
+
+---
+
+## 👨‍🏫 Teacher Portal
 
 - Subject Management
-- Unit & Topic Management
-- Question Bank Management
-- AI Question Generation
-- Manual Question Creation
-- Question Paper Generation
+- Unit Management
+- Topic Management
+- Question Bank
+- Question Paper Generator
 - Publish Exams
-- Student Performance Dashboard
-
----
-
-## 👨‍🎓 Student Module
-
-- Student Login
-- Attend Online Exams
-- Auto Save Answers
-- Submit Exams
-- View Results
+- PDF Export
 - Performance Dashboard
 
 ---
 
-## 🤖 AI Features
+## 👨‍🎓 Student Portal
 
-- AI Generated Questions
-- Intelligent Question Paper Creation
-- Automated Evaluation
-- Smart Exam Generation
+- Student Login
+- Online Examination
+- Real-Time Exam Interface
+- Auto Save Answers
+- Submit Exams
+- Result Dashboard
 
 ---
 
-## 📊 Dashboard
+## 📊 Analytics
 
-- Teacher Analytics
-- Student Dashboard
+- Student Performance Analysis
 - Exam Statistics
-- Result Analysis
+- Marks Distribution
+- Progress Tracking
+- Teacher Dashboard
 
 ---
 
-# 🛠 Tech Stack
+## 🔒 Security
 
-| Category | Technologies |
-|----------|--------------|
-| Frontend | React, TypeScript, Vite |
+- JWT Authentication
+- Role-Based Authorization
+- Protected REST APIs
+- Secure Session Management
+
+---
+
+# 🏗 System Architecture
+
+```mermaid
+flowchart LR
+
+A["👨‍🏫 Teacher"]
+
+B["📚 Subject & Question Bank"]
+
+C["🤖 AI Engine"]
+
+D["📄 Paper Generator"]
+
+E["🌐 FastAPI Backend"]
+
+F["🗄 Database"]
+
+G["👨‍🎓 Student"]
+
+H["📝 Online Examination"]
+
+I["📊 Analytics Dashboard"]
+
+A --> B
+
+B --> C
+
+C --> D
+
+D --> E
+
+E --> F
+
+F --> G
+
+G --> H
+
+H --> I
+```
+
+---
+
+# ⚡ Application Workflow
+
+```mermaid
+sequenceDiagram
+
+participant Teacher
+
+participant AI
+
+participant Backend
+
+participant Student
+
+participant Dashboard
+
+Teacher->>Backend: Create Subject
+
+Teacher->>Backend: Upload Question Bank
+
+Backend->>AI: Generate Question Paper
+
+AI->>Backend: Optimized Paper
+
+Backend->>Student: Publish Examination
+
+Student->>Backend: Submit Answers
+
+Backend->>Dashboard: Generate Results
+```
+
+---
+
+# 🛠 Technology Stack
+
+| Layer | Technology |
+|--------|------------|
+| Frontend | React + TypeScript |
 | Backend | FastAPI |
-| Authentication | JWT |
-| Database | SQLAlchemy |
-| API | REST API |
 | Language | Python |
-| Package Manager | npm |
+| Database | SQLAlchemy |
+| Authentication | JWT |
+| API | REST API |
+| PDF | Dynamic PDF Generation |
+| Version Control | Git & GitHub |
 
 ---
 
 # 📂 Project Structure
 
-```
-SmartQPaper
+```text
+SMARTQPAPER
+
+├── frontend/
+
+│ ├── components/
+
+│ ├── pages/
+
+│ ├── services/
+
+│ └── assets/
+
 │
-├── backend
-│   ├── auth
-│   ├── models
-│   ├── routers
-│   ├── schemas
-│   ├── services
-│   ├── uploads
-│   ├── main.py
-│   └── database.py
+
+├── backend/
+
+│ ├── auth/
+
+│ ├── models/
+
+│ ├── routers/
+
+│ ├── schemas/
+
+│ ├── services/
+
+│ ├── uploads/
+
+│ └── main.py
+
 │
-├── frontend
-│   ├── src
-│   ├── components
-│   ├── pages
-│   ├── services
-│   └── assets
-│
-└── README.md
+
+├── README.md
+
+└── package.json
 ```
 
 ---
 
-# ⚙️ Installation
+# 🚀 Installation
 
-## Clone Repository
+### Clone Repository
 
 ```bash
 git clone https://github.com/HARIESHSARAVANAN/SMARTQPAPER.git
 ```
 
-```bash
-cd SMARTQPAPER
-```
-
 ---
 
-## Backend
+### Backend
 
 ```bash
 cd backend
@@ -140,7 +246,7 @@ uvicorn main:app --reload
 
 ---
 
-## Frontend
+### Frontend
 
 ```bash
 cd frontend
@@ -152,101 +258,98 @@ npm run dev
 
 ---
 
-# 🚀 Workflow
+# 🌟 Highlights
 
-```
-Teacher Login
-      │
-      ▼
-Manage Subjects
-      │
-      ▼
-Create Question Bank
-      │
-      ▼
-AI Generates Questions
-      │
-      ▼
-Generate Question Paper
-      │
-      ▼
-Students Attend Exam
-      │
-      ▼
-Automatic Evaluation
-      │
-      ▼
-Results & Analytics
-```
+✅ AI Assisted Question Generation
+
+✅ Dynamic Question Papers
+
+✅ Online Examination System
+
+✅ Teacher Dashboard
+
+✅ Student Dashboard
+
+✅ JWT Authentication
+
+✅ RESTful API
+
+✅ PDF Question Paper Export
+
+✅ Responsive UI
 
 ---
 
-# 📸 Screenshots
+# 📈 Future Roadmap
 
-Add screenshots here.
+- 🤖 LLM-Based Question Generation
 
-```
-screenshots/
+- 🎤 Voice-Based Examination
 
-login.png
+- 📱 Mobile Application
 
-teacher-dashboard.png
+- ☁ Cloud Deployment
 
-student-dashboard.png
+- 📊 Advanced Analytics
 
-question-generator.png
+- 🧠 AI Plagiarism Detection
 
-results.png
-```
+- 🌍 Multi-language Support
 
----
+- 🔔 Email Notifications
 
-# 🔒 Authentication
-
-- JWT Authentication
-- Secure Login
-- Protected APIs
-- Role-Based Access
+- 🐳 Docker & Kubernetes Support
 
 ---
 
-# 📈 Future Enhancements
+# 🎯 Why SmartQPaper?
 
-- AI Difficulty Prediction
-- Question Recommendation System
-- Plagiarism Detection
-- Email Notifications
-- Cloud Deployment
-- Docker Support
-- CI/CD Pipeline
-- Mobile Application
+Traditional examination systems require significant manual effort and are prone to inconsistencies.
+
+SmartQPaper modernizes the examination process by integrating Artificial Intelligence with a scalable web platform, enabling educators to generate high-quality examinations efficiently while providing students with a seamless digital examination experience.
 
 ---
 
 # 🤝 Contributing
 
-Contributions are welcome.
+Contributions are welcome!
 
-1. Fork the repository
+```text
+🍴 Fork Repository
 
-2. Create a feature branch
+🌿 Create Branch
 
-3. Commit your changes
+💻 Commit Changes
 
-4. Push the branch
+🚀 Push Branch
 
-5. Open a Pull Request
+🎉 Open Pull Request
+```
 
 ---
 
 # 👨‍💻 Author
 
-### Hariesh Saravanan
+<div align="center">
 
-GitHub
+# Hariesh Saravanan
 
-https://github.com/HARIESHSARAVANAN
+### AI Engineer • Full Stack Developer • Machine Learning • Cybersecurity
+
+<a href="https://github.com/HARIESHSARAVANAN">
+
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+
+</a>
+
+</div>
 
 ---
 
-## ⭐ If you found this project useful, consider giving it a Star!
+<div align="center">
+
+## ⭐ Star this Repository if you found it useful!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=220&color=0:00c6ff,25:2c5364,50:203a43,75:0f2027,100:000000&animation=twinkling"/>
+
+</div>
